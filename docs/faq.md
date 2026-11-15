@@ -40,7 +40,7 @@ Not when it's idle. A tap only uses a tiny bit of current for about 100 ms.
 Because it isn't the LED's positive side. It's the base of the green driver transistor, and the base of a transistor that's switched on always sits at about 0.7 to 0.8 V.
 
 **Can I build my own?**
-The design files and parts list aren't published (see [LICENSE.md](../LICENSE.md)). The docs are here so you can understand how it works and how it compares.
+No. The design files and parts list aren't published, and the license doesn't allow copying the board (see [LICENSE.md](../LICENSE.md)). The docs are here so you can understand how it works and how it compares.
 
-**Why aren't there kits or bare boards?**
-The license allows a Plus+ with Green Thumb installed to be sold, and installing it as a service is fine too, but the board can't be sold on its own, as a kit, or as a bare PCB. See [LICENSE.md](../LICENSE.md).
+**Where do I get a board, and can I resell it?**
+Green Thumb boards are only sold by me. You can install one and sell the Plus+ with it installed, and installing it for other people as a service is fine too. What you can't do is resell the board on its own, as a kit, or as a bare PCB. See [LICENSE.md](../LICENSE.md).

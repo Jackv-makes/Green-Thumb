@@ -104,6 +104,6 @@ If Green Thumb saved you some button presses, you can buy me a coffee:
 
 # License
 
-**Please note that I DO ALLOW devices with Green Thumb installed to be sold, and offering installation as a service is fine too. Selling the board on its own, as a kit, or as a bare PCB is strictly prohibited.**
+**Please note that I DO ALLOW devices with Green Thumb installed to be sold, and offering installation as a service is fine too. Green Thumb boards are only sold by me, and reselling the board on its own, as a kit, or as a bare PCB is strictly prohibited.**
 
-Green Thumb is released under the Green Thumb Hardware License v1.0. The design files, bill of materials and assembly details aren't published. See [LICENSE.md](LICENSE.md) for the full terms.
+Green Thumb is released under the Green Thumb Hardware License v1.1. The design files, bill of materials and assembly details aren't published. See [LICENSE.md](LICENSE.md) for the full terms.

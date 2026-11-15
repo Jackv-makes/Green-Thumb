@@ -6,4 +6,4 @@ If you've tried Green Thumb or have ideas to improve it, I'd love to hear about 
 - **Docs.** Corrections and clearer explanations are always welcome. The design files themselves aren't published here.
 - **License.** By contributing, you agree your contribution is covered by the Green Thumb Hardware License in [LICENSE.md](LICENSE.md).
 
-Please don't open issues asking for the design files, the parts list, or where to buy bare boards. See the license.
+Please don't open issues asking for the design files or the parts list. Boards are only sold by me. See the license.

@@ -1,5 +1,9 @@
 # Changelog
 
+## License update (November 2026)
+
+- LICENSE.md is now version 1.1. The design files aren't published, so the license now covers just the docs and boards I make: you can share the docs, install a board, and sell a Plus+ with one installed. The old wording about modifying the design and making your own boards is gone. Boards are only sold by me, and reselling a board on its own is still not allowed.
+
 ## First public release (October 2026)
 
 - Taps the button for about 100 ms each time green turns on, and does nothing while green stays on or turns off.
