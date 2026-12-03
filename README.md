@@ -70,6 +70,8 @@ The full comparison, with each mod's wiring and the problems people have run int
 
 Solder the four pads on the flex to their matching points on the LED board: GREEN, BLUE, BTN and GND. That's it, nothing else on the Plus+ gets modified. There's a quick guide in [docs/install.md](docs/install.md), and [docs/testing.md](docs/testing.md) has a few checks to make sure it's working.
 
+**Heads up:** remove the double sided tape inside the Plus+ that sits on the battery after installing. If it's left in, the flex can stick to it and rip.
+
 # Docs
 
 - [How it works](docs/how-it-works.md)
